@@ -1,0 +1,4 @@
+@import "tailwindcss" theme(static);
+@source "../views/";
+@source "../../app/";
+@import "../design-system/_bundles/css/app.css";
